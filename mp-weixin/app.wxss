@@ -1,0 +1,2 @@
+page{background-color:#eef3f8;font-family:PingFang SC,Microsoft YaHei,Helvetica Neue,Arial,sans-serif;color:#1f2d3d;-webkit-font-smoothing:antialiased}.container{padding:24rpx}
+page{--status-bar-height:25px;--top-window-height:0px;--window-top:0px;--window-bottom:0px;--window-left:0px;--window-right:0px;--window-magin:0px}[data-c-h="true"]{display: none !important;}

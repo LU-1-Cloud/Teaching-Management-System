@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./common/vendor.js");Math;const t={__name:"App",setup:t=>(e.onLaunch(()=>{console.log("App Launch")}),()=>{})};function o(){const o=e.createSSRApp(t),p=e.createPinia();return o.use(p),{app:o}}o().app.mount("#app"),exports.createApp=o;

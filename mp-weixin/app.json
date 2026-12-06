@@ -1,0 +1,50 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/student/index",
+    "pages/student/leave",
+    "pages/student/result",
+    "pages/student/classroom",
+    "pages/teacher/index",
+    "pages/teacher/detail",
+    "pages/teacher/classroom",
+    "pages/admin/index",
+    "pages/admin/detail",
+    "pages/counselor/index",
+    "pages/counselor/leave"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "教学管理系统",
+    "navigationBarBackgroundColor": "#25b96b",
+    "backgroundColor": "#eef3f8"
+  },
+  "tabBar": {
+    "color": "#92a0af",
+    "selectedColor": "#25b96b",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/student/index",
+        "text": "首页",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/student/classroom",
+        "text": "课堂",
+        "iconPath": "static/tab-classroom.png",
+        "selectedIconPath": "static/tab-classroom-active.png"
+      },
+      {
+        "pagePath": "pages/student/result",
+        "text": "我的",
+        "iconPath": "static/tab-profile.png",
+        "selectedIconPath": "static/tab-profile-active.png"
+      }
+    ]
+  },
+  "permission": {},
+  "usingComponents": {}
+}
